@@ -50,8 +50,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 21354,
-      "sha256": "3bcc1fdb85fba4fbdb1710df992c207d64cd24aa53a25cec2f5d8289912c38eb"
+      "bytes": 21497,
+      "sha256": "e6732edeee66d46825bfc9b648bd094ebefeafbe9e5d07767b02ce9e7d87ca98"
     },
     {
       "path": "SECURITY.md",
@@ -652,6 +652,11 @@
       "path": "docs/provenance/source-selection.json",
       "bytes": 174522,
       "sha256": "3b61641dc44fa643beaa84747ede4672bd8241e9ce86a607f9d862839a8e8277"
+    },
+    {
+      "path": "docs/reports/vhdl-2x2-mesh-noc-project-report.pdf",
+      "bytes": 1587452,
+      "sha256": "61aed7625ff30a22cffb4246425a2b50eb7cfdfdd1951ef02f19df48a1ca0d66"
     },
     {
       "path": "docs/reproducibility.md",
