@@ -263,6 +263,8 @@ E: is the original lab installation, not a universal prerequisite. `-ProjectDir`
 
 ## Documentation and downloads
 
+[Academic project report (PDF)](docs/reports/vhdl-2x2-mesh-noc-project-report.pdf). Public technical edition covering RTL design, simulation, traffic experiments and the routed FPGA wrapper.
+
 | Start here | Contents |
 |---|---|
 | [Document catalogue](docs/document_catalogue.md) | Current report, source-code printout, all-screenshot document, reviewed walkthrough and historical archives |
@@ -300,11 +302,11 @@ The source and experiment traces support study of latency, offered/accepted rate
 
 ## Project team
 
-| Student | PRN | GitHub |
-|---|---|---|
-| **Anjor Giri** | 1022411048 | [@anjor022](https://github.com/anjor022) |
-| **Nidhi Kanoujia** | 1022411051 | [@nidhikanoujia-dev](https://github.com/nidhikanoujia-dev) |
-| **Deven Gaikwad** | 1022411052 | [@DevenGaikwad](https://github.com/DevenGaikwad) |
+| Student | GitHub |
+|---|---|
+| **Anjor Giri** | [@anjor022](https://github.com/anjor022) |
+| **Nidhi Kanoujia** | [@nidhikanoujia-dev](https://github.com/nidhikanoujia-dev) |
+| **Deven Gaikwad** | [@DevenGaikwad](https://github.com/DevenGaikwad) |
 
 **Faculty / mentor:** Dr. Madan Mali · **Institution:** DES Pune University · **Academic year:** 2026–27.
 
